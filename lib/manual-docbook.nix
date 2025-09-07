@@ -145,8 +145,7 @@ let
   # The XSL template to use. This is an extension of the standard
   # chunktoc.xsl template but with minor enhancements for highlight.js
   # support.
-  docbookXsl = pkgs.substituteAll {
-    src = ../lib/nmd-chunktoc.xsl;
+  docbookXsl = pkgs.replaceVars ../lib/nmd-chunktoc.xsl {
     docbook_xsl_ns = docbook-xsl-ns;
   };
 
